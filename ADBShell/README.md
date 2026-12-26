@@ -7,9 +7,7 @@
 
 ## Description
 
-App ini terlalu paranoid — dia tahu kamu mengintip.  
-Tekan tombol, dapat flag… tapi itu palsu.  
-Bypass semua layer proteksi dan buktikan kamu tidak bisa dideteksi.
+App ini terlalu paranoid — dia tahu kamu mengintip. Tekan tombol, dapat flag… tapi itu palsu. Bypass semua layer proteksi dan buktikan kamu tidak bisa dideteksi.
 
 ## Files
 
