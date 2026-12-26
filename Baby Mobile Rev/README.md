@@ -26,3 +26,9 @@ Temukan password yang tersembunyi di balik operasi bitwise.
 ```bash
 adb install XorShift.apk
 ```
+
+## Flag
+
+```
+HF10{XorShift_0bfusc4t3d}
+```

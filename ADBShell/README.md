@@ -36,3 +36,9 @@ adb shell "/data/local/tmp/frida-server &"
 # Launch dengan Frida
 frida -U -f com.ctf.debugtrap -l bypass.js
 ```
+
+## Flag
+
+```
+HF10{Fr1d4_Byp4ss_4nT1_D3bug}
+```
