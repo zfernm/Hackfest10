@@ -7,9 +7,8 @@
 
 ## Description
 
-Kode mereka sudah di-obfuscate, nama method semua jadi huruf satu.  
-Tapi logika tetap ada — kalau kamu cukup sabar untuk trace-nya.  
-Temukan password yang tersembunyi di balik operasi bitwise.
+Kode mereka sudah di-obfuscate, nama method semua jadi huruf satu. Tapi logika tetap ada — kalau kamu cukup sabar untuk trace-nya.  
+
 
 ## Files
 
